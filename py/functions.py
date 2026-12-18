@@ -15,5 +15,8 @@ from sklearn.metrics import accuracy_score
 from sklearn.metrics import confusion_matrix
 from sklearn.metrics import precision_score
 from sklearn.metrics import recall_score
+from sklearn.utils import resample
 
 import torch
+from torch import nn, optim
+from torch.utils.data import DataLoader, TensorDataset
