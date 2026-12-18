@@ -1,6 +1,11 @@
 # Advanced-Computation-UP2208360-project
 This is where I will be doing my coursework for Advanced Computation.
 
+"Will Pigeon Eat Bun?"
+Dataset from Kaggle: https://www.kaggle.com/datasets/prok2027/will-pigeon-eat-bun
+Last accessed: 18/12/26
+This project aims to see how well machine learning can predict if a pigeon will or will not eat a bun.
+
 All notebooks can be run by hitting run all. Code is unoptimised so expect waiting - no code black exceeds 1m wait time, though notebook 3 will have the highest wait time.
 
 Notebook 1: Traditional Machine Learning
